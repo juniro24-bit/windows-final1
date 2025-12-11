@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="11장.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="12장_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="12장_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="8장Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="9장 form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="7Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Album.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Creator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Game.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Manual.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Paint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StarCraftForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="로그인.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="마우스기본.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="마우스응용.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="키보드기본.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="키보드응용.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="회원가입.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
